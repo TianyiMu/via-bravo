@@ -21,3 +21,11 @@ shasum -a 256 -c Via-Bravo-macOS-arm64.zip.sha256
 This repository hosts game downloads and release notes. The playable app is in the macOS ZIP. GitHub’s automatic source archives contain the files in this repository.
 
 Airport map data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright). The app includes map data, credits and license notices.
+
+## Update the website
+
+The site lives in [website/](website/). Open [index.html](website/index.html) in a browser to preview it. HTML, CSS, JavaScript, images and fonts are served directly, with no build step.
+
+Push website changes to `main` to deploy them to [viabravo.mtianyi.com](https://viabravo.mtianyi.com/). Cloudflare Workers serves only `website/` as configured in [wrangler.jsonc](wrangler.jsonc). Keep private files out of this public repository.
+
+Game releases are independent. Keep the filename `Via-Bravo-macOS-arm64.zip` on every latest GitHub release so the download links keep working.

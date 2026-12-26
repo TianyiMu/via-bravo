@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="1024" height="1024">
+ <title>Via Bravo</title><rect width="128" height="128" rx="27" fill="#FFD34E"/>
+ <g stroke="#0C1821" stroke-width="12" fill="none"><path d="M33 108V25H70A19.5 19.5 0 0 1 70 64H33M33 64H78A19.5 19.5 0 0 1 78 103H63"/>
+ <path d="M33 89 Q33 64 58 64"/></g>
+ <path d="M51 103L70 90V116Z" fill="#0C1821"/></svg>

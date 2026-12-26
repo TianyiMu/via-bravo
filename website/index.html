@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Via Bravo | Air traffic control game for Mac</title>
+  <meta name="description" content="Run the tower in Via Bravo, a single-player air traffic control game for Mac. Guide flights at San Francisco, Portland and Tokyo Haneda. Play offline.">
+  <link rel="canonical" href="https://viabravo.mtianyi.com/">
+  <link rel="icon" href="images/via-bravo.svg">
+  <link rel="stylesheet" href="style.css">
+  <script src="site.js" defer></script>
+</head>
+<body>
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+    <symbol id="close" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></symbol>
+    <symbol id="save" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></symbol>
+  </svg>
+  <header id="top">
+    <div class="wrap bar">
+      <a class="brand" href="#top"><img src="images/via-bravo.svg" width="38" height="38" alt="">Via Bravo</a>
+      <nav aria-label="Main">
+        <a href="#screenshots">Screenshots</a>
+        <a href="#airports">Airports</a>
+        <a href="#faq">FAQ</a>
+        <a class="outline" href="#download" data-download><svg aria-hidden="true"><use href="#save"/></svg>Download</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="title">
+      <img class="scene" src="images/dusk.webp" fetchpriority="high" alt="">
+      <div class="wrap">
+        <div class="genre">
+          <svg viewBox="0 0 32 24" aria-hidden="true"><path d="M2 11v2m4-6v10m4-14v18m4-13v8m4-6v4m4-9v14m4-11v8m4-5v2"/></svg>
+          Air traffic control simulator
+        </div>
+        <h1 id="title">Via Bravo</h1>
+        <p>Guide planes from gate to runway. Decide who takes off and who lands next.</p>
+        <a class="primary" href="#download" data-download>
+          <svg class="apple" viewBox="0 0 24 24" aria-hidden="true"><path d="M17.2 1c.1 1.5-.5 2.9-1.4 3.9-1 1.1-2.4 1.8-3.8 1.7-.2-1.4.5-2.9 1.4-3.9C14.3 1.7 15.9 1 17.2 1ZM21 8.5c-4.2 2.4-3.4 8 .6 9.5-.6 1.6-2.7 5.6-4.9 5.6-1.6 0-2.2-1-4.2-1s-2.8 1-4.3 1C5.6 23.6 2 17.7 2 13.1 2 9.3 4.4 6.6 7.6 6.6c1.7 0 3.3 1.1 4.5 1.1 1.2 0 3-1.3 5-1.2 1.7.1 3 .8 3.9 2Z"/></svg>
+          Download for Mac
+        </a>
+        <small>Apple silicon <span>·</span> <a href="https://github.com/TianyiMu/via-bravo/releases/latest">Release notes</a></small>
+      </div>
+    </section>
+
+    <section class="wrap block" id="screenshots" aria-labelledby="shots-title">
+      <div class="heading">
+        <h2 id="shots-title">Screenshots</h2>
+        <div class="tools">
+          <button class="prev" aria-label="Previous screenshot"><svg aria-hidden="true"><use href="#arrow"/></svg></button>
+          <button class="next" aria-label="Next screenshot"><svg aria-hidden="true"><use href="#arrow"/></svg></button>
+        </div>
+      </div>
+      <div class="gallery">
+        <a href="images/traffic.webp"><img src="images/traffic.webp" alt="Flight strips beside a busy San Francisco airport map"><span>Rush hour at San Francisco</span></a>
+        <a href="images/exit.webp"><img src="images/exit.webp" alt="AAL446 turning off runway 28R onto taxiway K"><span>Leaving the runway</span></a>
+        <a href="images/route.webp"><img src="images/route.webp" alt="A green taxi route across Portland International"><span>Planning a taxi route</span></a>
+        <a href="images/fog.webp"><img loading="lazy" src="images/fog.webp" alt="The airspace display beside Portland’s foggy runways"><span>Tracking flights in fog</span></a>
+        <a href="images/pushback.webp"><img loading="lazy" src="images/pushback.webp" alt="AAL5305 backing out of its gate at San Francisco"><span>Pushback from gate B12</span></a>
+        <a href="images/haneda.webp"><img loading="lazy" src="images/haneda.webp" alt="The route from the terminal to runway 05 across the water"><span>Departing Tokyo Haneda</span></a>
+      </div>
+    </section>
+
+    <section class="wrap block" id="airports" aria-labelledby="fields-title">
+      <h2 id="fields-title">Airports</h2>
+      <div class="fields">
+        <article>
+          <img src="images/KPDX.svg" alt="Two parallel runways and a third crossing one of them">
+          <h3>Portland <span>KPDX</span></h3>
+          <p>Find a gap in departures to let a plane cross the runway.</p>
+        </article>
+        <article>
+          <img src="images/KSFO.svg" alt="Two pairs of intersecting runways">
+          <h3>San Francisco <span>KSFO</span></h3>
+          <p>Time takeoffs between landings on intersecting runways.</p>
+        </article>
+        <article>
+          <img src="images/RJTT.svg" alt="Four runways, one across the water">
+          <h3>Tokyo Haneda <span>RJTT</span></h3>
+          <p>Choose a gate for each arrival across three terminals.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="wrap block questions" id="faq" aria-labelledby="faq-title">
+      <h2 id="faq-title">FAQ</h2>
+      <div>
+        <details><summary>Do I need to know air traffic control?</summary><p>No. Choose Training at Portland and follow the guide to clear your first flight for landing.</p></details>
+        <details><summary>Can I play at my own pace?</summary><p>Yes. Sandbox has no time limit. Pause to plan a route or speed up to 8× between flights. For a score and a grade, choose a timed shift.</p></details>
+        <details><summary>Does it work offline?</summary><p>Yes. Via Bravo is a single-player game. Once you download it, you can play offline, including the radio calls.</p></details>
+        <details><summary>Which computers can run it?</summary><p>This version runs on Macs with Apple silicon. To check yours, choose About This Mac from the Apple menu and look for an Apple M-series chip.</p></details>
+      </div>
+    </section>
+    <section class="wrap block release" id="download">
+      <div><h2>Via Bravo for Mac</h2><p>For Apple silicon. macOS may block this unnotarized app.</p></div>
+      <a class="primary" data-download href="https://github.com/TianyiMu/via-bravo/releases/latest/download/Via-Bravo-macOS-arm64.zip"><svg aria-hidden="true"><use href="#save"/></svg>Download for Mac</a>
+    </section>
+  </main>
+  <footer class="wrap">
+    <a class="brand" href="#top"><img src="images/via-bravo.svg" width="30" height="30" alt="">Via Bravo</a>
+    <span>Map data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a></span>
+  </footer>
+
+  <dialog id="viewer" aria-label="Screenshot viewer">
+    <a target="_blank" rel="noopener" aria-label="Open full resolution screenshot in a new tab"><img alt=""></a>
+    <div class="heading">
+      <span aria-live="polite"></span>
+      <div class="tools">
+        <button class="prev" aria-label="Previous screenshot"><svg aria-hidden="true"><use href="#arrow"/></svg></button>
+        <button class="next" aria-label="Next screenshot"><svg aria-hidden="true"><use href="#arrow"/></svg></button>
+        <button class="close" aria-label="Close viewer" autofocus><svg aria-hidden="true"><use href="#close"/></svg></button>
+      </div>
+    </div>
+  </dialog>
+  <dialog id="build" aria-labelledby="build-title">
+    <button class="close" aria-label="Close download" autofocus><svg aria-hidden="true"><use href="#close"/></svg></button>
+    <img src="images/via-bravo.svg" width="48" height="48" alt="">
+    <h2 id="build-title">Via Bravo for Mac</h2>
+    <p>Latest release for Apple silicon</p>
+    <p>This app has no Apple Developer ID signature or notarization. macOS may block it from opening.</p>
+    <a class="primary" href="https://github.com/TianyiMu/via-bravo/releases/latest/download/Via-Bravo-macOS-arm64.zip"><svg aria-hidden="true"><use href="#save"/></svg>Download ZIP</a>
+  </dialog>
+</body>
+</html>
