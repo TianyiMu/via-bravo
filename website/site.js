@@ -50,7 +50,7 @@ document.querySelectorAll('[data-download]').forEach(link => {
     build.showModal()
   })
 })
-for (const dialog of [viewer, build]) {
+for (const dialog of document.querySelectorAll('dialog')) {
   dialog.querySelector('.close').onclick = () => dialog.close()
   dialog.addEventListener('click', event => {
     if (event.target !== dialog) return
@@ -60,3 +60,10 @@ for (const dialog of [viewer, build]) {
     }
   })
 }
+document.querySelectorAll('.browse').forEach(button => {
+  button.addEventListener('click', () => {
+    const dialog = document.getElementById(button.getAttribute('aria-controls'))
+    dialog.showModal()
+    dialog.scrollTop = 0
+  })
+})

@@ -4,13 +4,13 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Via Bravo | Air traffic control game for Mac</title>
-  <meta name="description" content="Run the tower in Via Bravo, a single-player air traffic control game for Mac. Guide flights at San Francisco, Portland and Tokyo Haneda. Play offline.">
+  <meta name="description" content="Learn to run the tower at San Francisco in Flight School. Play 32 scenarios across eight airports in Via Bravo, an offline air traffic control game for Mac.">
   <link rel="canonical" href="https://viabravo.mtianyi.com/">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Via Bravo | Air traffic control game for Mac">
-  <meta property="og:description" content="Run the tower at San Francisco, Portland or Tokyo Haneda. Guide planes from gate to runway and decide who lands next.">
+  <meta property="og:description" content="Work tower and ground at eight airports. Start in Flight School or pick one of 32 scenarios.">
   <meta property="og:url" content="https://viabravo.mtianyi.com/">
-  <meta property="og:image" content="https://viabravo.mtianyi.com/images/dusk.webp">
+  <meta property="og:image" content="https://viabravo.mtianyi.com/images/dawn.webp">
   <link rel="icon" href="images/via-bravo.svg">
   <link rel="stylesheet" href="style.css">
   <script src="site.js" defer></script>
@@ -19,7 +19,7 @@
   <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
     <symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
     <symbol id="close" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></symbol>
-    <symbol id="save" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></symbol>
+    <symbol id="download-icon" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></symbol>
   </svg>
   <header id="top">
     <div class="wrap bar">
@@ -28,26 +28,25 @@
         <a href="#screenshots">Screenshots</a>
         <a href="#airports">Airports</a>
         <a href="#faq">FAQ</a>
-        <a class="outline" href="#download" data-download><svg aria-hidden="true"><use href="#save"/></svg>Download</a>
+        <a class="outline" href="#download" data-download><svg aria-hidden="true"><use href="#download-icon"/></svg>Download</a>
       </nav>
     </div>
   </header>
 
   <main>
     <section class="hero" aria-labelledby="title">
-      <img class="scene" src="images/dusk.webp" fetchpriority="high" alt="">
+      <img class="scene" src="images/dawn.webp" fetchpriority="high" alt="">
       <div class="wrap">
         <div class="genre">
           <svg viewBox="0 0 32 24" aria-hidden="true"><path d="M2 11v2m4-6v10m4-14v18m4-13v8m4-6v4m4-9v14m4-11v8m4-5v2"/></svg>
-          Air traffic control simulator
+          Tower &amp; ground control simulator
         </div>
         <h1 id="title">Via Bravo</h1>
-        <p>Guide planes from gate to runway. Decide who takes off and who lands next.</p>
         <a class="primary" href="#download" data-download>
           <svg class="apple" viewBox="0 0 24 24" aria-hidden="true"><path d="M17.2 1c.1 1.5-.5 2.9-1.4 3.9-1 1.1-2.4 1.8-3.8 1.7-.2-1.4.5-2.9 1.4-3.9C14.3 1.7 15.9 1 17.2 1ZM21 8.5c-4.2 2.4-3.4 8 .6 9.5-.6 1.6-2.7 5.6-4.9 5.6-1.6 0-2.2-1-4.2-1s-2.8 1-4.3 1C5.6 23.6 2 17.7 2 13.1 2 9.3 4.4 6.6 7.6 6.6c1.7 0 3.3 1.1 4.5 1.1 1.2 0 3-1.3 5-1.2 1.7.1 3 .8 3.9 2Z"/></svg>
           Download for Mac
         </a>
-        <small>Apple silicon <span>·</span> <a href="https://github.com/TianyiMu/via-bravo/releases/latest">Release notes</a></small>
+        <small>Apple silicon <span>·</span> Play offline <span>·</span> <a href="https://github.com/TianyiMu/via-bravo/releases/latest">Release notes</a></small>
       </div>
     </section>
 
@@ -60,32 +59,58 @@
         </div>
       </div>
       <div class="gallery">
-        <a href="images/traffic.webp"><img src="images/traffic.webp" alt="Flight strips beside a busy San Francisco airport map"><span>Rush hour at San Francisco</span></a>
-        <a href="images/exit.webp"><img src="images/exit.webp" alt="AAL446 turning off runway 28R onto taxiway K"><span>Leaving the runway</span></a>
-        <a href="images/route.webp"><img src="images/route.webp" alt="A green taxi route across Portland International"><span>Planning a taxi route</span></a>
-        <a href="images/fog.webp"><img loading="lazy" src="images/fog.webp" alt="The airspace display beside Portland’s foggy runways"><span>Tracking flights in fog</span></a>
-        <a href="images/pushback.webp"><img loading="lazy" src="images/pushback.webp" alt="AAL5305 backing out of its gate at San Francisco"><span>Pushback from gate B12</span></a>
-        <a href="images/haneda.webp"><img loading="lazy" src="images/haneda.webp" alt="The route from the terminal to runway 05 across the water"><span>Departing Tokyo Haneda</span></a>
+        <a href="images/flight-school.webp"><img src="images/flight-school.webp" alt="A dashed line shows the route from gate E7 to runway 01R for SKW5236."><span>Flight School at San Francisco</span></a>
+        <a href="images/taoyuan.webp"><img src="images/taoyuan.webp" alt="KLM808 is ready to taxi at gate D1 beside parked aircraft at Taoyuan."><span>Taiwan Taoyuan’s busy apron</span></a>
+        <a href="images/haneda-bridge.webp"><img src="images/haneda-bridge.webp" alt="The taxi route for ANA239 crosses the water to runway 05."><span>Across the bridge at Haneda</span></a>
+        <a href="images/seattle.webp"><img loading="lazy" src="images/seattle.webp" alt="Seattle–Tacoma with arrivals on 16R and departures on 16L."><span>Seattle’s parallel runways</span></a>
+        <a href="images/runway-exit.webp"><img loading="lazy" src="images/runway-exit.webp" alt="AAL446 turns off 28R as another arrival calls on short final."><span>Clearing the runway at SFO</span></a>
+        <a href="images/shenzhen.webp"><img loading="lazy" src="images/shenzhen.webp" alt="Shenzhen Bao’an with flight strips and the regional airspace display."><span>Ground traffic at Shenzhen</span></a>
       </div>
     </section>
 
     <section class="wrap block" id="airports" aria-labelledby="fields-title">
-      <h2 id="fields-title">Airports</h2>
+      <h2 id="fields-title">8 airports, 32 scenarios</h2>
+      <p class="intro">Each airport has four shifts based on real flight schedules. Replay the same traffic or try a new variation.</p>
       <div class="fields">
         <article>
-          <img src="images/KPDX.svg" alt="Two parallel runways and a third crossing one of them">
-          <h3>Portland <span>KPDX</span></h3>
-          <p>Find a gap in departures to let a plane cross the runway.</p>
-        </article>
-        <article>
-          <img src="images/KSFO.svg" alt="Two pairs of intersecting runways">
+          <img src="images/KSFO.svg" loading="lazy" alt="San Francisco runway layout">
           <h3>San Francisco <span>KSFO</span></h3>
-          <p>Time takeoffs between landings on intersecting runways.</p>
+          <button class="browse" aria-label="See four scenarios at San Francisco" aria-haspopup="dialog" aria-controls="KSFO">See scenarios <svg aria-hidden="true"><use href="#arrow"/></svg></button>
         </article>
         <article>
-          <img src="images/RJTT.svg" alt="Four runways, one across the water">
+          <img src="images/KSEA.svg" loading="lazy" alt="Seattle–Tacoma runway layout">
+          <h3>Seattle–Tacoma <span>KSEA</span></h3>
+          <button class="browse" aria-label="See four scenarios at Seattle–Tacoma" aria-haspopup="dialog" aria-controls="KSEA">See scenarios <svg aria-hidden="true"><use href="#arrow"/></svg></button>
+        </article>
+        <article>
+          <img src="images/RCTP.svg" loading="lazy" alt="Taiwan Taoyuan runway layout">
+          <h3>Taiwan Taoyuan <span>RCTP</span></h3>
+          <button class="browse" aria-label="See four scenarios at Taiwan Taoyuan" aria-haspopup="dialog" aria-controls="RCTP">See scenarios <svg aria-hidden="true"><use href="#arrow"/></svg></button>
+        </article>
+        <article>
+          <img src="images/RJTT.svg" loading="lazy" alt="Tokyo Haneda runway layout">
           <h3>Tokyo Haneda <span>RJTT</span></h3>
-          <p>Choose a gate for each arrival across three terminals.</p>
+          <button class="browse" aria-label="See four scenarios at Tokyo Haneda" aria-haspopup="dialog" aria-controls="RJTT">See scenarios <svg aria-hidden="true"><use href="#arrow"/></svg></button>
+        </article>
+        <article>
+          <img src="images/KPDX.svg" loading="lazy" alt="Portland runway layout">
+          <h3>Portland <span>KPDX</span></h3>
+          <button class="browse" aria-label="See four scenarios at Portland" aria-haspopup="dialog" aria-controls="KPDX">See scenarios <svg aria-hidden="true"><use href="#arrow"/></svg></button>
+        </article>
+        <article>
+          <img src="images/KSJC.svg" loading="lazy" alt="San José runway layout">
+          <h3>San José <span>KSJC</span></h3>
+          <button class="browse" aria-label="See four scenarios at San José" aria-haspopup="dialog" aria-controls="KSJC">See scenarios <svg aria-hidden="true"><use href="#arrow"/></svg></button>
+        </article>
+        <article>
+          <img src="images/KRDU.svg" loading="lazy" alt="Raleigh–Durham runway layout">
+          <h3>Raleigh–Durham <span>KRDU</span></h3>
+          <button class="browse" aria-label="See four scenarios at Raleigh–Durham" aria-haspopup="dialog" aria-controls="KRDU">See scenarios <svg aria-hidden="true"><use href="#arrow"/></svg></button>
+        </article>
+        <article>
+          <img src="images/ZGSZ.svg" loading="lazy" alt="Shenzhen Bao’an runway layout">
+          <h3>Shenzhen Bao’an <span>ZGSZ</span></h3>
+          <button class="browse" aria-label="See four scenarios at Shenzhen Bao’an" aria-haspopup="dialog" aria-controls="ZGSZ">See scenarios <svg aria-hidden="true"><use href="#arrow"/></svg></button>
         </article>
       </div>
     </section>
@@ -93,15 +118,16 @@
     <section class="wrap block questions" id="faq" aria-labelledby="faq-title">
       <h2 id="faq-title">FAQ</h2>
       <div>
-        <details><summary>Do I need to know air traffic control?</summary><p>No. Choose Training at Portland and follow the guide to clear your first flight for landing.</p></details>
-        <details><summary>Can I play at my own pace?</summary><p>Yes. Sandbox has no time limit. Pause to plan a route or speed up to 8× between flights. For a score and a grade, choose a timed shift.</p></details>
+        <details><summary>Do I need to know air traffic control?</summary><p>No. Start with Flight School at San Francisco. In about four minutes, you’ll guide one plane to its gate and clear another for takeoff. Choose “Show me” for a hint or “Watch instead” for a demonstration.</p></details>
+        <details><summary>Can I play at my own pace?</summary><p>Yes. Shifts start at normal speed. Press Space to pause and issue clearances, or speed up to 8× between calls. Sandbox has no time limit.</p></details>
+        <details><summary>How long is a scenario?</summary><p>Scenarios run for 15 to 50 minutes of game time. Finish every flight and your shift ends early. For a quiet start, try Noon on Bravo at Portland.</p></details>
         <details><summary>Does it work offline?</summary><p>Yes. Via Bravo is a single-player game. Once you download it, you can play offline, including the radio calls.</p></details>
         <details><summary>Which computers can run it?</summary><p>This version runs on Macs with Apple silicon. To check yours, choose About This Mac from the Apple menu and look for an Apple M-series chip.</p></details>
       </div>
     </section>
     <section class="wrap block release" id="download">
       <div><h2>Via Bravo for Mac</h2><p>For Apple silicon. macOS may block this unnotarized app.</p></div>
-      <a class="primary" data-download href="https://github.com/TianyiMu/via-bravo/releases/latest/download/Via-Bravo-macOS-arm64.zip"><svg aria-hidden="true"><use href="#save"/></svg>Download for Mac</a>
+      <a class="primary" data-download href="https://github.com/TianyiMu/via-bravo/releases/latest/download/Via-Bravo-macOS-arm64.zip"><svg aria-hidden="true"><use href="#download-icon"/></svg>Download for Mac</a>
     </section>
   </main>
   <footer class="wrap">
@@ -124,9 +150,65 @@
     <button class="close" aria-label="Close download" autofocus><svg aria-hidden="true"><use href="#close"/></svg></button>
     <img src="images/via-bravo.svg" width="48" height="48" alt="">
     <h2 id="build-title">Via Bravo for Mac</h2>
-    <p>Latest release for Apple silicon</p>
+    <p>Apple silicon · Play offline</p>
     <p>This app has no Apple Developer ID signature or notarization. macOS may block it from opening.</p>
-    <a class="primary" href="https://github.com/TianyiMu/via-bravo/releases/latest/download/Via-Bravo-macOS-arm64.zip"><svg aria-hidden="true"><use href="#save"/></svg>Download ZIP</a>
+    <a class="primary" href="https://github.com/TianyiMu/via-bravo/releases/latest/download/Via-Bravo-macOS-arm64.zip"><svg aria-hidden="true"><use href="#download-icon"/></svg>Download ZIP</a>
+  </dialog>
+  <dialog class="brief" id="KSFO" aria-labelledby="KSFO-name">
+    <div class="heading"><h2 id="KSFO-name">San Francisco</h2><button class="close" aria-label="Close scenarios" autofocus><svg aria-hidden="true"><use href="#close"/></svg></button></div>
+    <section><h3>A break by the bay</h3><div>Easy · 15 min · 4 flights</div><p>Two arrivals meet a Washington departure. Use the gap before the last inbound.</p></section>
+    <section><h3>East Coast heavies</h3><div>Normal · 30 min · 10 flights</div><p>A Dreamliner for Dulles and a 777 for Newark head out of T3. A regional jet needs a gap.</p></section>
+    <section><h3>Fog on the 28s</h3><div>Normal · 30 min · 10 flights</div><p>Anchorage is ready to go. Fog slows the exits, with a second wave of arrivals still to come.</p></section>
+    <section><h3>Across the 28s</h3><div>Hard · 40 min · 17 flights</div><p>Departures on the 01s cross both landing paths. Watch for the Newark 787 and a turn to rain.</p></section>
+  </dialog>
+  <dialog class="brief" id="KSEA" aria-labelledby="KSEA-name">
+    <div class="heading"><h2 id="KSEA-name">Seattle–Tacoma</h2><button class="close" aria-label="Close scenarios" autofocus><svg aria-hidden="true"><use href="#close"/></svg></button></div>
+    <section><h3>North gates</h3><div>Easy · 15 min · 4 flights</div><p>Chicago is ready at N as Las Vegas comes in. Leave a path open past D.</p></section>
+    <section><h3>Honolulu exchange</h3><div>Normal · 25 min · 8 flights</div><p>Two Honolulu A330s share the 08:00 gate time. One needs to push. The other needs a way into S.</p></section>
+    <section><h3>Rain on the west side</h3><div>Normal · 30 min · 10 flights</div><p>Arrivals build over Puget Sound. Keep the exits clear as rain slows the trip to the gates.</p></section>
+    <section><h3>Three strips south</h3><div>Hard · 45 min · 19 flights</div><p>Two arrival streams share the field with departures on 16C and 16L. Fog cuts visibility.</p></section>
+  </dialog>
+  <dialog class="brief" id="RCTP" aria-labelledby="RCTP-name">
+    <div class="heading"><h2 id="RCTP-name">Taiwan Taoyuan</h2><button class="close" aria-label="Close scenarios" autofocus><svg aria-hidden="true"><use href="#close"/></svg></button></div>
+    <section><h3>Before sunrise</h3><div>Easy · 20 min · 4 flights</div><p>Seattle, then Bangkok. Two long-hauls follow at 04:55. Only the north runway is in the plan.</p></section>
+    <section><h3>Heavy departures</h3><div>Normal · 30 min · 10 flights</div><p>Two widebodies list B7 twenty minutes apart. Get Fukuoka moving and find space for Cebu.</p></section>
+    <section><h3>Room for the A380</h3><div>Normal · 35 min · 11 flights</div><p>Dubai’s A380 prefers D6. Parking there blocks D7. Leave room for Beijing to push from D14.</p></section>
+    <section><h3>One runway at noon</h3><div>Hard · 30 min · 11 flights</div><p>One wet runway. Nagoya is due out of B4 fifteen minutes before Hong Kong wants the same gate.</p></section>
+  </dialog>
+  <dialog class="brief" id="RJTT" aria-labelledby="RJTT-name">
+    <div class="heading"><h2 id="RJTT-name">Tokyo Haneda</h2><button class="close" aria-label="Close scenarios" autofocus><svg aria-hidden="true"><use href="#close"/></svg></button></div>
+    <section><h3>Three for home</h3><div>Easy · 20 min · 3 flights</div><p>Okinawa, Itami and Fukuoka are five minutes apart. All three finish at domestic T2.</p></section>
+    <section><h3>First bridge out</h3><div>Normal · 35 min · 7 flights</div><p>Fukuoka and Itami open together. Runway 05 is across the water. Allow time for the long taxi.</p></section>
+    <section><h3>South afternoon</h3><div>Normal · 30 min · 10 flights</div><p>The afternoon plan brings arrivals down both 16s. Departures share 16R or take 22.</p></section>
+    <section><h3>Seven o’clock at T2</h3><div>Hard · 45 min · 17 flights</div><p>Arrivals open the shift. Departures at 19:00 and again at 19:15 compete for the wet T2 apron.</p></section>
+  </dialog>
+  <dialog class="brief" id="KPDX" aria-labelledby="KPDX-name">
+    <div class="heading"><h2 id="KPDX-name">Portland</h2><button class="close" aria-label="Close scenarios" autofocus><svg aria-hidden="true"><use href="#close"/></svg></button></div>
+    <section><h3>Noon on Bravo</h3><div>Easy · 20 min · 4 flights</div><p>Sacramento is in. Seattle needs room to push before San Francisco and Salt Lake City arrive.</p></section>
+    <section><h3>The second wave</h3><div>Normal · 30 min · 10 flights</div><p>Two arrival waves, one outbound. Use the break to clear the way to the B gates.</p></section>
+    <section><h3>Seven sharp</h3><div>Normal · 25 min · 8 flights</div><p>A single Sacramento arrival needs a path through the 07:00 departure rush on wet pavement.</p></section>
+    <section><h3>Honolulu heavy</h3><div>Hard · 45 min · 17 flights</div><p>An A330 is leaving for Honolulu. Make room at D before rain slows the next departure wave.</p></section>
+  </dialog>
+  <dialog class="brief" id="KSJC" aria-labelledby="KSJC-name">
+    <div class="heading"><h2 id="KSJC-name">San José</h2><button class="close" aria-label="Close scenarios" autofocus><svg aria-hidden="true"><use href="#close"/></svg></button></div>
+    <section><h3>One to cross</h3><div>Easy · 20 min · 4 flights</div><p>Boise is the only arrival. Find a gap to cross 30R before the departure line builds.</p></section>
+    <section><h3>The six o’clock push</h3><div>Normal · 25 min · 8 flights</div><p>Six crews are scheduled out in two minutes. Balance Terminal A against Southwest jets at B.</p></section>
+    <section><h3>Across to B</h3><div>Normal · 30 min · 10 flights</div><p>Two arrivals and a Los Angeles departure share 09:20. Keep the crossings moving toward B.</p></section>
+    <section><h3>Wet crossings</h3><div>Hard · 45 min · 15 flights</div><p>Three departures open the shift. At 20:10, three arrivals and a departure all need 30R.</p></section>
+  </dialog>
+  <dialog class="brief" id="KRDU" aria-labelledby="KRDU-name">
+    <div class="heading"><h2 id="KRDU-name">Raleigh–Durham</h2><button class="close" aria-label="Close scenarios" autofocus><svg aria-hidden="true"><use href="#close"/></svg></button></div>
+    <section><h3>Lunch at T2</h3><div>Easy · 15 min · 4 flights</div><p>Three arrivals head for Terminal 2. Find a gap for the regional jet bound for JFK.</p></section>
+    <section><h3>Five at seven</h3><div>Normal · 30 min · 9 flights</div><p>Five flights share a 07:00 gate time. Feed the parallels from both terminals.</p></section>
+    <section><h3>Last lights</h3><div>Normal · 25 min · 6 flights</div><p>Austin heads to T1. The other five crews want T2. Fog slows the trip from the runway.</p></section>
+    <section><h3>Atlanta exchange</h3><div>Hard · 50 min · 18 flights</div><p>Atlanta has a flight each way at 17:25. Rain slows the ramp as the evening rush begins.</p></section>
+  </dialog>
+  <dialog class="brief" id="ZGSZ" aria-labelledby="ZGSZ-name">
+    <div class="heading"><h2 id="ZGSZ-name">Shenzhen Bao’an</h2><button class="close" aria-label="Close scenarios" autofocus><svg aria-hidden="true"><use href="#close"/></svg></button></div>
+    <section><h3>Before six</h3><div>Easy · 20 min · 4 flights</div><p>Hanoi arrives as Ho Chi Minh City pushes. A Melbourne A330 follows. The plan leaves 33 out.</p></section>
+    <section><h3>After midnight</h3><div>Normal · 30 min · 10 flights</div><p>Two waves of arrivals split between T3 and the satellite. No departures will open up stands.</p></section>
+    <section><h3>Bangkok against the tide</h3><div>Normal · 30 min · 8 flights</div><p>Bangkok is the only inbound. Its way to T3 cuts through the morning push.</p></section>
+    <section><h3>The noon switch</h3><div>Hard · 50 min · 20 flights</div><p>Rain reaches the field as both ramps need departures. Decide who gets the shared runway 33.</p></section>
   </dialog>
 </body>
 </html>
